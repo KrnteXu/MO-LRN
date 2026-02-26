@@ -28,7 +28,7 @@ pip install -r requirements.txt
 ---
 
 ## 🧪 Running the Demo
-* **Notebook:** `toy_example.ipynb`
+* **Notebook:** `toyexample.ipynb`
 * **What it does:** Generates non-stationary multi-output data, fits the MO-LRN model, and visualizes the uncertainty quantification.
 
 ## ✒️ Citation
