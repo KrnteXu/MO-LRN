@@ -42,3 +42,6 @@ If you find our work useful for your research, please cite our paper:
   year={2026}
 }
 ```
+
+## 📝 Acknowledgments
+Our implementation builds upon the core structure of the [MOGPTK](https://github.com/GAMES-UChile/mogptk) library. We have extended and modified the framework to support the MO-LRN kernel architectures proposed in our paper.
